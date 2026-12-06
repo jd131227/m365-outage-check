@@ -1,0 +1,5 @@
+# Keep scripts byte-for-byte (CRLF line endings) - Windows PowerShell 5.1 and cmd need them
+*.cmd -text
+*.ps1 -text
+*.txt -text
+*.md  text eol=lf
